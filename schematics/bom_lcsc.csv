@@ -1,0 +1,7 @@
+Designator,Component,Package,LCSC Part,Quantity,Notes
+U1,ESP32-WROOM-32 DevKit,30-Pin Module,C2837372,1,Main 3.3V GPIO controller
+ISO1,PC817 Optocoupler,DIP-4 / SOP-4,C6640,2,Galvanic isolation for Relay CH1 and CH2
+K1,Songle SRD-05VDC-SL-C 5V Relay,THT 5-Pin,C35449,2,10A 250VAC / 30VDC SPDT output relays
+D1,1N4148 / 1N4007 Flyback Diode,DO-41 / SOD-123,C2128,2,Back-EMF suppression across relay coils
+Q1,2N2222 / S8050 NPN Transistor,SOT-23 / TO-92,C2146,2,Drives 5V relay coil from optocoupler output
+R1,1 kOhm 1/4W Resistor,0805 / Axial,C21190,2,Optocoupler LED current limiting resistor
